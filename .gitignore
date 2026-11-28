@@ -1,0 +1,9 @@
+# Local working data: never commit
+competitors/*
+!competitors/README.md
+analysis/
+videos/
+.env
+tools/models/
+__pycache__/
+*.pyc
